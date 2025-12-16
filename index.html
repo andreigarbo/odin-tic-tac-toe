@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bbh-bartle-regular">
+    <div id="color-fill-modal"></div>
+    <div id="initial-modal">
+        <div class="initial-modal-row">
+            <label for="player-one-name">Player one name:</label>
+            <input type="text" name="player-one-name" id="player-one-name-input">
+        </div>
+        <div class="initial-modal-row">
+            <label for="player-two-name">Player two name:</label>
+            <input type="text" name="player-two-name" id="player-two-name-input">
+        </div>
+        <button id="submit-player-names-button" class="common-button-class">Submit</button>
+    </div>
+    <div id="positioning-container" class="not-visible">
+        <div id="container">
+            <div id="title">
+                <p>TIC TAC TOE</p>
+            </div>
+            <div id="header">
+                <div class="player-score">
+                    <p id="player-one-name"></p>
+                    <p>X</p>
+                </div>
+                <div class="player-score">
+                    <p id="player-two-name"></p>
+                    <p>0</p>
+                </div>
+            </div>
+            <div id="grid-container">
+                <div id="grid-cell-one" class="grid-cell"></div>
+                <div id="grid-cell-two" class="grid-cell"></div>
+                <div id="grid-cell-three" class="grid-cell"></div>
+                <div id="grid-cell-four" class="grid-cell"></div>
+                <div id="grid-cell-five" class="grid-cell"></div>
+                <div id="grid-cell-six" class="grid-cell"></div>
+                <div id="grid-cell-seven" class="grid-cell"></div>
+                <div id="grid-cell-eight" class="grid-cell"></div>
+                <div id="grid-cell-nine" class="grid-cell"></div>
+            </div>
+            <div id="game-result-container" class="not-visible">
+                <div id="game-result">It's a draw!</div>
+            </div>
+            <div id="reset-button-div">
+                <button id="reset-button" class="common-button-class">Reset</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,170 @@
+:root {
+    --blue-slate: #555B6E;
+    --muted-teal: #89B0AE;
+    --frozen-water: #BEE3DB;
+    --bright-snow: #FAF9F9;
+    --peach-fuzz: #FFD6BA;
+}
+
+@font-face {
+    font-family: "BBH Bartle";
+    src: url('fonts/BBHBartle-Regular.ttf');
+}
+
+.bbh-bartle-regular {
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+#positioning-container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--blue-slate);
+}
+
+#container {
+    background-color: var(--blue-slate);
+    border-style: solid;
+    border-radius: 10px;
+    border-color: var(--blue-slate);
+}
+
+#title {
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    background-color: var(--peach-fuzz);
+    border-radius: 300px;
+    margin-bottom: 5px;
+}
+
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-style: solid;
+    background-color: var(--muted-teal);
+    border-color: var(--muted-teal);
+    border-radius: 300px;
+}
+
+.player-score {
+    width: 50%;
+    border-style: solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 300px;
+    border-color: var(--frozen-water);
+    background-color: var(--frozen-water);
+}
+
+.player-score:first-of-type {
+    margin-right: 5px;
+}
+
+
+.player-score:last-of-type {
+    margin-left: 5px;
+}
+
+#grid-container {
+    display: grid;
+    gap: 1vh;
+    grid-template-columns: repeat(3, 20vh);
+    grid-template-rows: repeat(3, 20vh);
+}
+
+.grid-cell {
+    font-size: 10vh;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 20px;
+    display: flex;
+    border-color: var(--bright-snow);
+    background-color: var(--bright-snow);
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-cell:hover {
+    font-size: 11vh;
+    filter: brightness(92%);
+    transition: 0.1s;
+}
+
+#reset-button-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.common-button-class {
+    margin-top: 30px;
+    border-radius: 300px;
+    border-style: solid;
+    font-family: "BBH Bartle";
+}
+
+#reset-button {
+    padding: 12px;
+    width: 40vh;
+    height: 5vh;
+    background-color: var(--frozen-water);
+    border-color: var(--frozen-water);
+}
+
+#submit-player-names-button {
+    background-color: var(--bright-snow);
+    border-color: var(--bright-snow);
+}
+
+#initial-modal {
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--peach-fuzz);
+    width: 240px;
+    padding: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.not-visible {
+    display: none;
+    visibility: hidden;
+}
+
+#color-fill-modal {
+    width: 100%;
+    height: 100%;
+    background-color: var(--blue-slate);
+}
+
+#game-result-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    background-color: var(--peach-fuzz);
+    margin-top: 10px;
+    border-radius: 30px;
+}
